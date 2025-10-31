@@ -17,22 +17,6 @@ It includes:
 - Support for **Babel** transpilation
 
 
-## 🗂️ Folder Structure
-
-webpack-boilerplate/
-│
-├── 📁 src/
-│   ├── app.js          # Entry point
-│   ├── styles.scss       # Global styles
-│   │
-├── 📁 deploy/               # Auto-generated build output
-│
-├── webpack.config.js     # Webpack configuration
-├── .babelrc              # Babel configuration
-├── package.json
-└── README.md
-
-
 ## ⚙️ Installation & Setup
 
 1. **Clone the repository**
